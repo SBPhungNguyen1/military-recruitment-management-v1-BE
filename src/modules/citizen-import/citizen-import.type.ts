@@ -1,0 +1,27 @@
+export type ImportAnalyzeAge17 = {
+  birth_full_name: string;
+  preferred_full_name: string;
+  date_of_birth: string;
+  identity_number: string;
+  education_level: number;
+  school_or_workplace: string;
+  technical_qualification: string;
+  permanent_address: string;
+  current_address: string;
+  hamlet_village_area: string;
+  family_component: string;
+  personal_component: string;
+  ethnicity: string;
+  religion: string;
+  number_of_siblings: number;
+  birth_order: number;
+  father_full_name: string;
+  father_birth_year: number;
+  father_occupation: string;
+  mother_full_name: string;
+  mother_birth_year: number;
+  mother_occupation: string;
+  policy: string;
+  management_status: string;
+  note: string;
+};

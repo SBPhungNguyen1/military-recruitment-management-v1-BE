@@ -1,0 +1,16 @@
+stages:
+  - deploy
+
+deploy:
+  stage: deploy
+  only:
+    - master
+  script:
+    - echo "===== Load NVM ====="
+    - export NVM_DIR="/home/nodejs/.nvm"
+    - '[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh"'
+    - nvm use 22.22.2
+
+    - echo "===== Run script ====="
+    - cd ~/
+    - ./script_nvqs_v1_be.sh
